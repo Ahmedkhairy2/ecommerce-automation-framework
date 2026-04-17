@@ -1,0 +1,26 @@
+{
+  "validUsers": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "description": "Standard user with full access"
+    },
+    {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "description": "User that experiences slow page loads"
+    },
+    {
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "description": "User with UI glitches — use for visual tests"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectedError": "Epic sadface: Sorry, this user has been locked out."
+    }
+  ]
+}
